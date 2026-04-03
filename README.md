@@ -1,6 +1,6 @@
 Hi, I'm Daniel 👋
 
-I'm learning Python and building projects focused on QA Automation.
+I'm learning Python and building practical QA Automation projects while improving my testing mindset.
 
 🔧 Skills:
 - Python
