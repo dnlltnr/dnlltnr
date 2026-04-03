@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Daniel 👋
 
-<!--
-**dnlltnr/dnlltnr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning Python and building projects focused on QA Automation.
 
-Here are some ideas to get you started:
+🔧 Skills:
+- Python
+- OOP
+- Git
+- pytest
+- API testing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Projects:
+- API Test Suite (requests, pytest)
+- Task manager CLI (Python)
+- and more
+
+🎯 Goals:
+- QA Automation
+- AI / Software development
